@@ -9,7 +9,8 @@ This project presents an analysis of Bengaluru Traffic Accident data using Table
 ### Dashboard Link
 
 [Click here to view my Tableau Public dashboard]
-(https://public.tableau.com:9443/views/BengaluruTrafficAccidentAnalysisDashboard/BengaluruTrafficAccidentAnalysisDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+(https://public.tableau.com/views/BengaluruTrafficAccidentAnalysisDashboard/BengaluruTrafficAccidentAnalysisDashboard)
+
 
 ### Project File
 
